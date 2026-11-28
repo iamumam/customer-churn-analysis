@@ -16,7 +16,7 @@ Churn is expensive: every lost subscriber is lost recurring revenue. This projec
 
 ## Dataset
 
-- **Source:** [https://www.kaggle.com/datasets/zeyadmohamed26/netflix-customer-churn-and-engagement-analytics]
+- **Source:** https://www.kaggle.com/datasets/zeyadmohamed26/netflix-customer-churn-and-engagement-analytics
 - **Records:** 5,000 customers
 - **File:** [`data/customer_churn.xlsx`](data/customer_churn.xlsx)
 - **Fields:** last login days, watch hours, subscription type, payment method, region, churn status
